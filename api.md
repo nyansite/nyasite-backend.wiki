@@ -37,3 +37,14 @@
 | passwd   | 密码      |
 | email    | 电子邮件地址  |
 
+# api/login
+
+登录;传入表单
+
+提交：
+
+| Key      | Explain |
+| -------- | ------- |
+| username | 用户名或者邮箱 |
+| passwd   | 密码      |
+
